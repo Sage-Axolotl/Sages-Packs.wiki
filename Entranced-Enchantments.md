@@ -31,4 +31,18 @@
 - Increases the holder's attack speed. Only works in main hand.
 - 5 levels
 - Applies to: Weapons
--  Non-treasure
+- Non-treasure
+
+# Step
+
+- Increases step height to one block
+- 1 level
+- Applies to: Leggings
+- Treasure
+
+# Zoom Out
+
+- Increases third person camera distance
+- 5 levels
+- Applies to: Saddles and harnesses
+- Non-treasure
