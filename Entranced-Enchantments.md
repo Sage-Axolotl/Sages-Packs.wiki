@@ -42,7 +42,7 @@
 
 # Zoom Out
 
-- Increases third person camera distance
+- Increases third person camera distance while riding mounts
 - 5 levels
 - Applies to: Saddles and harnesses
 - Non-treasure
